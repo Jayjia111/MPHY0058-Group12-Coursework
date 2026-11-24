@@ -1,0 +1,3 @@
+recording,sampling_frequency_hz,duration_s,peak_frequency_hz,heart_rate_fft_bpm,heart_rate_beats_bpm
+Problem 1 (optical sensor CSV),29.970,30.43,0.9191,55.15,55.53
+Problem 2 (finger video, grayscale),29.978,61.75,1.1978,71.87,71.95
