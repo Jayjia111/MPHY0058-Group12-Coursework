@@ -16,7 +16,14 @@ Heart rate estimation from an optical sensor signal (Problem 1) and from a video
 
 ## Running the notebook
 
-Activate the course environment (`conda activate MPHY0058_environment`), open this folder in VS Code and run `heart_rate_analysis.ipynb` from top to bottom.
+Problem 2 reads the video with OpenCV, which is not included in the course environment (`MPHY0058_environment.yml`). Install it once inside the course environment:
+
+```
+conda activate MPHY0058_environment
+pip install opencv-python
+```
+
+Then open this folder in VS Code, select the `MPHY0058_environment` kernel and run `heart_rate_analysis.ipynb` from top to bottom.
 
 ## Group members and division of work
 
@@ -43,7 +50,7 @@ Sections numbered 1.x cover Problem 1, sections numbered 2.x cover Problem 2, an
 | 1.7 | Dayu Zhou | Sets the FFT values outside 0.7 to 4.0 Hz to zero and transforms back to a time signal with `np.fft.ifft` |
 | 1.8 | Dayu Zhou | Collects the steps of 1.3 to 1.7 into the function `estimate_heart_rate(time, signal)` |
 | 1.9 | Dayu Zhou | Counts beats in the filtered signal with `find_peaks` and converts the mean beat-to-beat interval into a heart rate, as a check on the FFT result |
-| 2.1 | Yvaine Zhang | Reads the video frame by frame with PyAV, converts each frame to grayscale with `rgb2gray` and takes its mean; also records the time, the mean R, G and B values and the brightest pixel of each frame |
+| 2.1 | Yvaine Zhang | Reads the video frame by frame with OpenCV (`cv2.VideoCapture`), converts each frame to grayscale with `cv2.cvtColor` and takes its mean; also records the time, the mean R, G and B values and the brightest pixel of each frame |
 | 2.2 | Yvaine Zhang | Checks the frame intervals, frame rate, Nyquist frequency, frequency resolution and saturation, and plots the first frame with its colour histogram |
 | 2.3 | Yvaine Zhang | Plots the mean grayscale value over time |
 | 2.4 | Yvaine Zhang | Saves the time, grayscale, R, G and B series to `outputs/video_mean_intensity.csv` |
