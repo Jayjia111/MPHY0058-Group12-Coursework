@@ -33,6 +33,7 @@ Then open this folder in VS Code, select the `MPHY0058_environment` kernel and r
 | Dayu Zhou | DYAV1 | 1.4 to 1.9 | 2.1, 2.2, 3.1 |
 | Yvaine Zhang | YvainZhang713 | 2.1 to 2.4 | 2.3, 3.2 |
 | Shiwen Fang | fswuclbme | 2.5 to 2.7, 3 | 4 Discussion, 5 Conclusion |
+| Bob Xie | bobxie2006-svg | Code review | Report checking and editing, reference checking |
 
 ## Notebook sections
 
