@@ -5,7 +5,7 @@ Heart rate estimation from an optical sensor signal (Problem 1) and from a video
 ## Contents
 
 - `heart_rate_analysis.ipynb`: Jupyter notebook with the code for both problems
-- `Group12_report.docx`: the report
+- `Group12_report.docx` and `Group12_report.pdf`: the report (Word and PDF)
 - `data/heart_beat_signal.csv`: optical sensor data for Problem 1
 - `figures/`: figures saved by the notebook
 - `outputs/`: CSV files saved by the notebook
@@ -51,13 +51,13 @@ Sections numbered 1.x cover Problem 1, sections numbered 2.x cover Problem 2, an
 | 1.7 | Dayu Zhou | Sets the FFT values outside 0.7 to 4.0 Hz to zero and transforms back to a time signal with `np.fft.ifft` |
 | 1.8 | Dayu Zhou | Collects the steps of 1.3 to 1.7 into the function `estimate_heart_rate(time, signal)` |
 | 1.9 | Dayu Zhou | Counts beats in the filtered signal with `find_peaks` and converts the mean beat-to-beat interval into a heart rate, as a check on the FFT result |
-| 2.1 | Yvaine Zhang | Reads the video frame by frame with OpenCV (`cv2.VideoCapture`), converts each frame to grayscale with `cv2.cvtColor` and takes its mean; also records the time, the mean R, G and B values and the brightest pixel of each frame |
-| 2.2 | Yvaine Zhang | Checks the frame intervals, frame rate, Nyquist frequency, frequency resolution and saturation, and plots the first frame with its colour histogram |
-| 2.3 | Yvaine Zhang | Plots the mean grayscale value over time |
-| 2.4 | Yvaine Zhang | Saves the time, grayscale, R, G and B series to `outputs/video_mean_intensity.csv` |
+| 2.1 | Yvaine Zhang | Reads the video frame by frame with OpenCV (`cv2.VideoCapture`), converts each frame to grayscale with `cv2.cvtColor` and takes its mean; also records the frame timestamps and the brightest pixel of each frame |
+| 2.2 | Yvaine Zhang | Checks the frame count, frame intervals, sampling frequency, Nyquist frequency, FFT frequency spacing, brightness range and pixel saturation |
+| 2.3 | Yvaine Zhang | Plots the mean grayscale brightness over time |
+| 2.4 | Yvaine Zhang | Saves the timestamp and mean grayscale brightness series to `outputs/finger_video_brightness.csv` and verifies that it can be reloaded |
 | 2.5 | Shiwen Fang | Applies `estimate_heart_rate` to the mean grayscale signal |
 | 2.6 | Shiwen Fang | Plots the spectrum, counts beats with `heart_rate_from_peaks` and plots the detected beats |
-| 2.7 | Shiwen Fang | Calculates the heart rate and the relative pulse size for the grayscale signal and for each of the R, G and B channels |
+| 2.7 | Shiwen Fang | Extracts the mean R, G and B values of each frame and calculates the FFT heart rate and relative pulse size for grayscale and each colour channel |
 | 3 | Shiwen Fang | Prints a summary table for both problems and saves it to `outputs/heart_rate_results.csv` |
 
 ## Workflow
